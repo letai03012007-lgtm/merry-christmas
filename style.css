@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle, #00131a, #000);
+  color: white;
+  text-align: center;
+  font-family: 'Mountains of Christmas', cursive;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 60px;
+  margin-top: 20px;
+  cursor: pointer;
+  text-shadow: 0 0 20px red, 0 0 40px green;
+}
+
+#handwriting {
+  font-size: 26px;
+  color: pink;
+  min-height: 40px;
+}
+
+/* TREE */
+.tree-container {
+  position: relative;
+  width: 320px;
+  margin: auto;
+}
+
+.tree-img {
+  width: 100%;
+  filter: drop-shadow(0 0 25px green);
+}
+
+.star {
+  font-size: 40px;
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: translateX(-50%) rotate(360deg); }
+}
+
+/* LIGHTS */
+.light {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: blink 1.5s infinite alternate;
+}
+
+@keyframes blink {
+  from { opacity: 0.3; }
+  to { opacity: 1; }
+}
+
+/* PHOTOS */
+.photo {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  box-shadow: 0 0 15px white;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* VỊ TRÍ 8 ẢNH */
+.p1 { top: 80px; left: 40px; }
+.p2 { top: 80px; right: 40px; }
+.p3 { top: 150px; left: 10px; }
+.p4 { top: 150px; right: 10px; }
+.p5 { top: 220px; left: 40px; }
+.p6 { top: 220px; right: 40px; }
+.p7 { top: 290px; left: 90px; }
+.p8 { top: 290px; right: 90px; }
+
+/* HEART */
+.heart {
+  position: fixed;
+  font-size: 20px;
+  animation: fly 2s forwards;
+}
+
+@keyframes fly {
+  to { transform: translateY(-120px); opacity: 0; }
+}
+
+/* FIREWORK */
+#fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+

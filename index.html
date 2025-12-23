@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas 🎄</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <canvas id="fireworks"></canvas>
+
+  <h1 class="title" onclick="showMainMessage()">🎄 Merry Christmas 🎄</h1>
+  <div id="handwriting"></div>
+
+  <!-- TREE -->
+  <div class="tree-container">
+    <div class="star">⭐</div>
+    <img src="images/tree.jpg" class="tree-img">
+    <div class="lights"></div>
+
+    <!-- 8 PHOTOS -->
+    <img src="images/photo1.jpg" class="photo p1" onclick="openGift(1)">
+    <img src="images/photo2.jpg" class="photo p2" onclick="openGift(2)">
+    <img src="images/photo3.jpg" class="photo p3" onclick="openGift(3)">
+    <img src="images/photo4.jpg" class="photo p4" onclick="openGift(4)">
+    <img src="images/photo5.jpg" class="photo p5" onclick="openGift(5)">
+    <img src="images/photo6.jpg" class="photo p6" onclick="openGift(6)">
+    <img src="images/photo7.jpg" class="photo p7" onclick="openGift(7)">
+    <img src="images/photo8.jpg" class="photo p8" onclick="openGift(8)">
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://storage.googleapis.com/webai-54992.appspot.com/WeWishYouAMerryChristmas.mp3">
+  </audio>
+
+  <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
